@@ -14,7 +14,7 @@ function Write-PrinterLog {
     )
     $logfolder = "C:\ProgramData\SoftPrinting"
     $logFile = "SoftPrinter.log"
-    $logPath = "$path\$logFile"
+    $logPath = "$logfolder\$logFile"
 
     # Create log file if it doesn't exist
     if (-not (Test-path $logfolder)){
